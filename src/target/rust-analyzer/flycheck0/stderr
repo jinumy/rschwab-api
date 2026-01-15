@@ -1,0 +1,58 @@
+   0.151090200s  INFO prepare_target{force=false package_id=rschwab-api v0.1.0 (D:\workspace\rust\rschwab-api) target="rschwab_api"}: cargo::core::compiler::fingerprint: fingerprint error for rschwab-api v0.1.0 (D:\workspace\rust\rschwab-api)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("rschwab_api", ["lib"], "D:\\workspace\\rust\\rschwab-api\\src\\lib.rs", Edition2024) }
+   0.151142900s  INFO prepare_target{force=false package_id=rschwab-api v0.1.0 (D:\workspace\rust\rschwab-api) target="rschwab_api"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\workspace\rust\rschwab-api\target\debug\.fingerprint\rschwab-api-47643669f77cfb34\lib-rschwab_api`
+
+Caused by:
+    지정된 파일을 찾을 수 없습니다. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.183744400s  INFO prepare_target{force=false package_id=rschwab-api v0.1.0 (D:\workspace\rust\rschwab-api) target="rschwab_api"}: cargo::core::compiler::fingerprint: fingerprint error for rschwab-api v0.1.0 (D:\workspace\rust\rschwab-api)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("rschwab_api", ["lib"], "D:\\workspace\\rust\\rschwab-api\\src\\lib.rs", Edition2024) }
+   0.183775600s  INFO prepare_target{force=false package_id=rschwab-api v0.1.0 (D:\workspace\rust\rschwab-api) target="rschwab_api"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\workspace\rust\rschwab-api\target\debug\.fingerprint\rschwab-api-6dc0ffe883e0cad4\test-lib-rschwab_api`
+
+Caused by:
+    지정된 파일을 찾을 수 없습니다. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+    Checking rschwab-api v0.1.0 (D:\workspace\rust\rschwab-api)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.26s
